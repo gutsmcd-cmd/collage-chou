@@ -1,0 +1,40 @@
+{
+ "name": "Photo Collage",
+ "short_name": "Photo Collage",
+ "description": "Put photos side by side, as one.",
+ "start_url": "/photo-collage/",
+ "display": "standalone",
+ "background_color": "#f6f1e3",
+ "theme_color": "#3e6b4c",
+ "lang": "en",
+ "scope": "/photo-collage/",
+ "id": "/photo-collage/",
+ "dir": "ltr",
+ "orientation": "any",
+ "icons": [
+  {
+   "src": "/photo-collage/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/photo-collage/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/photo-collage/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/photo-collage/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
